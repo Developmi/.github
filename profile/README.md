@@ -6,7 +6,7 @@
 
 ## About
 
-**Developmi** is the technical brand of **Miguel Lozano**, Infrastructure & DevSecOps Consultant.
+**Developmi** is the technical brand of **Miguel Lozano**, Platform & DevSecOps Engineer.
 
 This organization hosts open-source projects focused on infrastructure engineering, networking, DevSecOps, cloud architecture, security automation, and self-hosted platforms.
 
@@ -23,17 +23,11 @@ Each repository states its status and what was validated. Developmi is **not a c
 
 ## Focus Areas
 
-* ☁️ Cloud & Infrastructure Engineering
-* 🛡️ DevSecOps
-* 🌐 Networking
-* 🔥 Caddy & Coraza WAF
-* 🏗️ Infrastructure as Code
-* 📦 Self-hosted Platforms
-* 📈 Observability
-* 🔐 Private Mesh Networking
-* 📚 NIST-aligned Hardening
-* 💾 Disaster Recovery
-* 💰 FinOps & Cost Efficiency
+* Platform Engineering (Kubernetes, k3s, Docker Swarm)
+* DevSecOps and supply chain security
+* Caddy & Coraza WAF
+* Infrastructure as Code (OpenTofu, Ansible)
+* Observability
 
 ---
 
