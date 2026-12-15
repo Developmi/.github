@@ -8,7 +8,7 @@
 
 **Developmi** is the technical brand of **Miguel Lozano**, Infrastructure & DevSecOps Consultant.
 
-This organization hosts open-source projects focused on infrastructure engineering, networking, DevSecOps, cloud architecture, security automation, and self-hosted platforms.
+This organization hosts open-source projects focused on infrastructure, DevSecOps, security automation and self-hosted platforms.
 
 The goal is simple:
 
@@ -17,27 +17,29 @@ The goal is simple:
 * Promote infrastructure sovereignty.
 * Contribute reusable open-source components.
 
-Each repository states its status and what was validated. Developmi is **not a company** and does **not** provide commercial support through this organization. Client-specific implementations, proprietary Infrastructure as Code, and consulting deliverables remain private.
+Each repository states its status and what was validated. Developmi is **not a company** and does **not** provide commercial support through this organization. Client-specific implementations, proprietary Infrastructure as Code, and consulting deliverables remain private. Public, reproducible labs with measured results are in progress.
 
 ---
 
 ## Focus Areas
 
-* ☁️ Cloud & Infrastructure Engineering
-* 🛡️ DevSecOps
-* 🌐 Networking
+* ☁️ Cloud & Bare-Metal Infrastructure
+* 🛡️ DevSecOps & NIST-aligned Hardening
 * 🔥 Caddy & Coraza WAF
-* 🏗️ Infrastructure as Code
-* 📦 Self-hosted Platforms
+* 🏗️ Infrastructure as Code (OpenTofu, Ansible)
+* 📦 Self-hosted Platforms & Containers (k3s, Docker Swarm, Compose)
 * 📈 Observability
 * 🔐 Private Mesh Networking
-* 📚 NIST-aligned Hardening
-* 💾 Disaster Recovery
-* 💰 FinOps & Cost Efficiency
+* 💾 Backup & Disaster Recovery
 
 ---
 
 ## Featured Projects
+
+### ⚙️ [Hardened](https://github.com/Developmi/hardened)
+Ansible framework for bare metal on Debian 12 and Ubuntu 22.04 - mapped to NIST 800-53 and CIS,
+Tailscale private mesh, CrowdSec, SOPS + age secrets, Molecule tested.
+Validated in production on up to 2 Brain and 10 Muscle nodes across Oracle Cloud, AWS, Azure and GCP, on AMD64 and ARM64. A scale test to 3 Brain and 30 Muscle is in progress and not yet confirmed.
 
 ### 🛡️ [Caddy WAF](https://github.com/Developmi/caddy-waf)
 Production-hardened Docker image - Caddy + Coraza WAF + OWASP CRS v4.29.0.
@@ -46,11 +48,6 @@ Cosign-signed, SLSA provenance, Trivy scanning, non-root (UID 1337), multi-arch 
 ### 🖥️ [Caddy WAF UI](https://github.com/Developmi/caddy-waf-ui)
 Management UI for caddy-waf. Go stdlib only, zero runtime dependencies.
 Centralized control plane for WAF rules, logs and threat visibility.
-
-### ⚙️ [Hardened](https://github.com/Developmi/hardened)
-Ansible framework for bare metal on Debian 12 and Ubuntu 22.04 - mapped to NIST 800-53 and CIS,
-Tailscale private mesh, CrowdSec, SOPS + age secrets, Molecule tested.
-Validated in production on up to 2 Brain and 10 Muscle nodes across Oracle Cloud, AWS, Azure and GCP, on AMD64 and ARM64. A scale test to 3 Brain and 30 Muscle is in progress and not yet confirmed.
 
 ### 📊 [Multitenant ELT](https://github.com/Developmi/multitenant-elt)
 Multi-tenant ELT pipeline - dlt + dbt Core + PostgreSQL 16 + Metabase.
