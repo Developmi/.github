@@ -17,7 +17,7 @@ The goal is simple:
 * Promote infrastructure sovereignty.
 * Contribute reusable open-source components.
 
-Each repository states its status and what was validated. Developmi is **not a company** and does **not** provide commercial support through this organization. Client-specific implementations, proprietary Infrastructure as Code, and consulting deliverables remain private. Public, reproducible labs with measured results are in progress.
+Each repository states its status and what was validated. Developmi is **not a company** and does **not** provide commercial support through this organization. Client-specific implementations, proprietary Infrastructure as Code, and consulting deliverables remain private. Public, reproducible labs with measured results live in [Developmi/platform-labs](https://github.com/Developmi/platform-labs), starting with [Lab 01: Hardened k3s + caddy-waf](https://github.com/Developmi/platform-labs/tree/9845561257193c5348dcfb45e48e017e7ec6d3cf/labs/01-k3s-hardened).
 
 ---
 
@@ -35,6 +35,10 @@ Each repository states its status and what was validated. Developmi is **not a c
 ---
 
 ## Featured Projects
+
+### 🧪 [Platform Labs](https://github.com/Developmi/platform-labs)
+Reproducible infrastructure & DevSecOps labs with measured benchmarks and chaos tests.
+[Lab 01 (Hardened k3s + caddy-waf)](https://github.com/Developmi/platform-labs/tree/9845561257193c5348dcfb45e48e017e7ec6d3cf/labs/01-k3s-hardened): ~21 vs ~1.7 CPU-ms/req WAF cost (with/without response-body inspection), 200 RPS at 7.04 ms p95, and `Local` vs `Cluster` `kill -9` resilience (14 vs 3 failed requests at 20 RPS).
 
 ### ⚙️ [Hardened](https://github.com/Developmi/hardened)
 Ansible framework for bare metal on Debian 12 and Ubuntu 22.04 - mapped to NIST 800-53 and CIS,
